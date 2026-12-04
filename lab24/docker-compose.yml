@@ -1,0 +1,22 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: lab24-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+  app:
+    build: .
+    container_name: lab24-api
+    ports:
+      - "3000:3000"
+    environment:
+      MONGODB_URI: mongodb://mongodb:27017
+      DB_NAME: bbmo_01_23
+      JWT_ACCESS_SECRET: local_access_secret_change_me
+      JWT_REFRESH_SECRET: local_refresh_secret_change_me
+    depends_on:
+      - mongodb
+volumes:
+  mongo_data:

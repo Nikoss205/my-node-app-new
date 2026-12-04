@@ -1,0 +1,8 @@
+name,email,group_name,age,course
+"Lab24 Admin","admin.lab24@example.com","ББМО-01-23","25",""
+"Nikita Shikel Updated","nikita.lab24@example.com","ББМО-01-23","21",""
+"Егор Борисюк","egor.test24@example.com","ББМО-01-23","20",""
+"Егор Борисюк","egor.mvc24@example.com","ББМО-01-23","20","2"
+"Иван Обновленный","ivan@example.com","ББМО-01-23","21",""
+"Мария","maria@example.com","ББМО-01-23","20","2"
+"Тестовый пользователь","test24@example.com","ББМО-01-23","20","2"
