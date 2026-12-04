@@ -1,0 +1,15 @@
+{
+  "name": "lab22-mysql",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №22 — MySQL подключение и работа с БД",
+  "main": "mysql-connect.js",
+  "scripts": {
+    "task1": "node mysql-connect.js",
+    "task2": "node mysql-crud.js",
+    "task3": "node mysql-errors.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.9.7"
+  }
+}
