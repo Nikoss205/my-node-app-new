@@ -9,7 +9,10 @@
     "task3": "node mysql-errors.js"
   },
   "dependencies": {
-    "dotenv": "^16.4.5",
-    "mysql2": "^3.9.7"
+    "dotenv": "^16.6.1",
+    "koa": "^3.3.0",
+    "koa-bodyparser": "^4.4.1",
+    "koa-router": "^14.0.0",
+    "mysql2": "^3.26.6"
   }
 }
