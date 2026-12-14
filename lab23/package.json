@@ -1,0 +1,23 @@
+{
+  "name": "lab23-mongodb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Лабораторная работа №23 — MongoDB и Node.js. Шикель Никита, группа 401",
+  "scripts": {
+    "task1": "node task1-connection/mongodb-connect.js",
+    "task2": "node task2-crud/mongodb-crud.js",
+    "task3": "node task3-advanced/mongodb-advanced.js",
+    "task4": "node task4-transactions/mongodb-transactions.js",
+    "start": "node task5-koa-dao/server.js",
+    "dev": "node --watch task5-koa-dao/server.js"
+  },
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "koa": "^2.15.3",
+    "koa-bodyparser": "^4.4.1",
+    "mongodb": "^6.12.0",
+    "ws": "^8.18.0"
+  }
+}
